@@ -1,0 +1,30 @@
+{
+  "name": "nova-nvh-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nova NVH Lab with the Nova automotive engineering agent. Offline-first diagnostics for the 2016 Holden VF Commodore SV6.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "start": "node server/preview.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.3",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "^5.1.2",
+    "fake-indexeddb": "6.2.5",
+    "typescript": "5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^3.2.7"
+  }
+}
